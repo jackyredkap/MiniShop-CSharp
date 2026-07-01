@@ -1,0 +1,15 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+
+# Debug files
+*.pdb
+*.cache
+
+# SQLite database (ถ้าไม่ต้องการอัปโหลด)
+# MiniShop.db
