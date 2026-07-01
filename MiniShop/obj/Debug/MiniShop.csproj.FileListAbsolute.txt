@@ -1,0 +1,13 @@
+C:\Projects\CSharp\MiniShop\MiniShop\bin\Debug\MiniShop.exe.config
+C:\Projects\CSharp\MiniShop\MiniShop\bin\Debug\MiniShop.exe
+C:\Projects\CSharp\MiniShop\MiniShop\bin\Debug\MiniShop.pdb
+C:\Projects\CSharp\MiniShop\MiniShop\bin\Debug\System.Data.SQLite.dll
+C:\Projects\CSharp\MiniShop\MiniShop\bin\Debug\System.Data.SQLite.xml
+C:\Projects\CSharp\MiniShop\MiniShop\obj\Debug\MiniShop.csproj.AssemblyReference.cache
+C:\Projects\CSharp\MiniShop\MiniShop\obj\Debug\MiniShop.Properties.Resources.resources
+C:\Projects\CSharp\MiniShop\MiniShop\obj\Debug\MiniShop.csproj.GenerateResource.cache
+C:\Projects\CSharp\MiniShop\MiniShop\obj\Debug\MiniShop.csproj.CoreCompileInputs.cache
+C:\Projects\CSharp\MiniShop\MiniShop\obj\Debug\MiniShop.csproj.Up2Date
+C:\Projects\CSharp\MiniShop\MiniShop\obj\Debug\MiniShop.exe
+C:\Projects\CSharp\MiniShop\MiniShop\obj\Debug\MiniShop.pdb
+C:\Projects\CSharp\MiniShop\MiniShop\obj\Debug\MiniShop.frmProduct.resources

@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projects\\CSharp\\MiniShop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{184147A9-B689-487C-B5D8-5A2638084E33}|MiniShop\\MiniShop.csproj|C:\\Projects\\CSharp\\MiniShop\\minishop\\frmproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{184147A9-B689-487C-B5D8-5A2638084E33}|MiniShop\\MiniShop.csproj|solutionrelative:minishop\\frmproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{184147A9-B689-487C-B5D8-5A2638084E33}|MiniShop\\MiniShop.csproj|c:\\projects\\csharp\\minishop\\minishop\\frmproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{184147A9-B689-487C-B5D8-5A2638084E33}|MiniShop\\MiniShop.csproj|solutionrelative:minishop\\frmproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{184147A9-B689-487C-B5D8-5A2638084E33}|MiniShop\\MiniShop.csproj|c:\\projects\\csharp\\minishop\\minishop\\frmproduct.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{184147A9-B689-487C-B5D8-5A2638084E33}|MiniShop\\MiniShop.csproj|solutionrelative:minishop\\frmproduct.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{184147A9-B689-487C-B5D8-5A2638084E33}|MiniShop\\MiniShop.csproj|C:\\Projects\\CSharp\\MiniShop\\minishop\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{184147A9-B689-487C-B5D8-5A2638084E33}|MiniShop\\MiniShop.csproj|solutionrelative:minishop\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmProduct.Designer.cs",
+              "DocumentMoniker": "C:\\Projects\\CSharp\\MiniShop\\MiniShop\\frmProduct.Designer.cs",
+              "RelativeDocumentMoniker": "MiniShop\\frmProduct.Designer.cs",
+              "ToolTip": "C:\\Projects\\CSharp\\MiniShop\\MiniShop\\frmProduct.Designer.cs",
+              "RelativeToolTip": "MiniShop\\frmProduct.Designer.cs",
+              "ViewState": "AgIAACUBAAAAAAAAAAAAACIAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T11:20:41.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Projects\\CSharp\\MiniShop\\MiniShop\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "MiniShop\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Projects\\CSharp\\MiniShop\\MiniShop\\Services\\ProductService.cs",
+              "RelativeToolTip": "MiniShop\\Services\\ProductService.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAcwHEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T09:20:16.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmProduct.cs",
+              "DocumentMoniker": "C:\\Projects\\CSharp\\MiniShop\\MiniShop\\frmProduct.cs",
+              "RelativeDocumentMoniker": "MiniShop\\frmProduct.cs",
+              "ToolTip": "C:\\Projects\\CSharp\\MiniShop\\MiniShop\\frmProduct.cs",
+              "RelativeToolTip": "MiniShop\\frmProduct.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAiwEkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T08:45:36.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmProduct.cs [Design]",
+              "DocumentMoniker": "C:\\Projects\\CSharp\\MiniShop\\MiniShop\\frmProduct.cs",
+              "RelativeDocumentMoniker": "MiniShop\\frmProduct.cs",
+              "ToolTip": "C:\\Projects\\CSharp\\MiniShop\\MiniShop\\frmProduct.cs [Design]",
+              "RelativeToolTip": "MiniShop\\frmProduct.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T08:05:38.869Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
